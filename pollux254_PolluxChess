@@ -1,0 +1,48 @@
+# Project Title
+**Pollux's Chess** – Competitive On-Chain Chess Tournaments
+
+# Brief Description
+Pollux's Chess is a skill-based chess tournament platform that brings the XRPL and Xahau communities together to compete for real XAH and NFT prizes.
+
+Players connect their Xaman wallet and pay a 5 XAH entry fee to join tournaments. The winner takes 9.5 XAH (after a small 0.5 XAH platform fee), with optional NFT prize deposits adding exciting collectible rewards. The web app is fully deployed and live on Xahau Mainnet, offering seamless mobile-friendly wallet connectivity, instant matchmaking queues, and engaging gameplay.
+
+Designed to foster community interaction and demonstrate Xahau's speed and low costs for real-world gaming applications, Pollux's Chess stands as one of the first complete competitive games in the ecosystem — proving blockchain's power for fun, rewarding entertainment.
+
+Future roadmap includes Evernode integration for enhanced hosting, ranked ladders, leaderboards, and migration to Hooks for fully automated, trustless prize distribution and tournament logic.
+
+# Participants (names or nicknames)
+Pollux
+
+# Participants’ Social Media
+- X/Twitter: @pollux2789
+- Telegram: @plx589
+- TikTok: @p0llux11
+
+# Contact Email
+johnny4ps3@gmail.com
+
+# Link to the Online Project
+https://pollux-chess.vercel.app/
+
+*(Live on Xahau Mainnet | Coming soon to Evernode)*
+
+# Xahau Address to receive the prize in case of winning
+rhAaDqi8tqd2f4HJbAwqUHs6VdQrktppmh
+
+# Link to Documentation
+User guidance is provided directly in the app via a detailed FAQ section and intuitive interface. Technical details, wallet integration flow, and transaction logic are documented in the repository code and comments.
+
+# Hooks code in C and matching hash
+This version uses standard Xahau transactions for payments, wallet authentication, and NFT handling. Hooks integration is planned for future updates to automate prize distribution and advanced tournament management.
+
+# Hooks account of the project
+N/A (Hooks not implemented in current version)
+
+# Link to Project’s Repository
+https://github.com/pollux254/pollux-chess
+
+# Other Links (optional)
+- Live Demo: https://pollux-chess.vercel.app/
+- Source Code Repository: https://github.com/pollux254/pollux-chess
+- Announcement Tweet: *(Add your tweet link here after posting and tagging @XahauNetwork)*
+- Demo Video: *(Optional — add if you record one)*
